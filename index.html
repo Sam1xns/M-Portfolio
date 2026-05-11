@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M Portfolio | Преміум фотограф</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">M Portfolio</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" data-key="nav-home">Головна</a></li>
+                <li><a href="coments.html" data-key="nav-reviews">Відгуки</a></li>
+                <li><a href="#booking" data-key="nav-book">Замовити</a></li>
+                <li><a href="#contacts" data-key="nav-contacts">Контакти</a></li>
+            </ul>
+        </nav>
+        <div class="lang-switcher">
+            <button onclick="setLanguage('uk')">UA</button>
+            <button onclick="setLanguage('en')">EN</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <h1 data-key="hero-title">Зберігаю найкращі моменти вашого життя</h1>
+                <p data-key="hero-sub">Професійна портретна та сімейна фотографія</p>
+                <a href="#booking" class="btn" data-key="hero-btn">Забронювати дату</a>
+            </div>
+        </section>
+
+        <section id="about" class="dark-section">
+            <div class="about-header">
+                <h2 data-key="about-main-title">Про мене та мій підхід</h2>
+                <p data-key="about-main-sub">Індивідуальний підхід, професійна техніка, емоційний результат</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="icon-circle gold-bg">
+                        <span class="icon-camera">📷</span>
+                    </div>
+                    <h3 data-key="feat-about-1">Індивідуальні історії</h3>
+                    <p data-key="feat-about-sub1">Кожна зйомка для мене — це окрема історія, яку ми створюємо разом.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="icon-circle gold-bg">
+                        <span class="icon-edit">🖌️</span>
+                    </div>
+                    <h3 data-key="feat-about-2">Професійна обробка</h3>
+                    <p data-key="feat-about-sub2">Використовую сучасні методи ретуші, щоб кожен кадр був ідеальним.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon-circle gold-bg">
+                        <span class="icon-heart">❤️</span>
+                    </div>
+                    <h3 data-key="feat-about-3">Враження на все життя</h3>
+                    <p data-key="feat-about-sub3">Головна мета — зберегти ваші щирі емоції та щасливі моменти.</p>
+                </div>
+            </div>
+
+            <div class="about-text-extra">
+                <p data-key="about-extra-p">Я професійний фотограф, який обожнює свою справу. Працюю з професійним світлом та технікою, щоб ви отримали результат найвищої якості.</p>
+                <div class="about-image-minimal">
+                    <img src="9.jpg" alt="Фотограф">
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio">
+            <h2 data-key="portfolio-title">Мої роботи</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="1.jpg" alt="Робота 1"></div>
+                <div class="gallery-item"><img src="2.jpg" alt="Робота 2"></div>
+                <div class="gallery-item"><img src="3.jpg" alt="Робота 3"></div>
+                <div class="gallery-item"><img src="4.jpg" alt="Робота 4"></div>
+                <div class="gallery-item"><img src="5.jpg" alt="Робота 5"></div>
+                <div class="gallery-item"><img src="6.jpg" alt="Робота 6"></div>
+                <div class="gallery-item"><img src="7.jpg" alt="Робота 7"></div>
+                <div class="gallery-item"><img src="8.jpg" alt="Робота 8"></div>
+            </div>
+        </section>
+
+        <section id="pricing">
+            <h2 data-key="price-title">Вартість послуг</h2>
+            <div class="pricing-grid">
+                <div class="price-card">
+                    <h3 data-key="price-basic">Експрес</h3>
+                    <div class="price">500 ₴</div>
+                    <ul>
+                        <li data-key="price-b1">30 хвилин зйомки</li>
+                        <li data-key="price-b2">15 фотографій в обробці</li>
+                        <li data-key="price-b3">Готовність за 3 дні</li>
+                    </ul>
+                    <a href="#booking" class="btn btn-outline" data-key="price-btn">Замовити</a>
+                </div>
+                
+                <div class="price-card popular">
+                    <div class="badge" data-key="price-badge">Хіт</div>
+                    <h3 data-key="price-standart">Стандарт</h3>
+                    <div class="price">2 500 ₴</div>
+                    <ul>
+                        <li data-key="price-s1">3 години зйомки</li>
+                        <li data-key="price-s2">50 фотографій в обробці</li>
+                        <li data-key="price-s3">Допомога з позуванням</li>
+                    </ul>
+                    <a href="#booking" class="btn" data-key="price-btn">Замовити</a>
+                </div>
+
+                <div class="price-card">
+                    <h3 data-key="price-premium">Преміум</h3>
+                    <div class="price">4 500 ₴</div>
+                    <ul>
+                        <li data-key="price-p1">5 годин зйомки</li>
+                        <li data-key="price-p2">Всі вдалі кадри (від 100 шт)</li>
+                        <li data-key="price-p3">Оренда студії включена</li>
+                    </ul>
+                    <a href="#booking" class="btn btn-outline" data-key="price-btn">Замовити</a>
+                </div>
+
+                <div class="price-card custom-package">
+                    <h3 data-key="price-custom">Конструктор</h3>
+                    <div class="price"><span id="custom-price">1 000</span> ₴</div>
+                    <div class="custom-options">
+                        <div class="range-group">
+                            <label><span data-key="opt-hours-label">Тривалість (годин):</span> <span id="hours-val">1</span></label>
+                            <input type="range" id="hours-slider" min="1" max="10" value="1" class="custom-slider">
+                        </div>
+                        <label><input type="checkbox" value="800" class="custom-addon"> <span data-key="opt-studio">Оренда студії (+800 ₴)</span></label>
+                        <label><input type="checkbox" value="500" class="custom-addon"> <span data-key="opt-makeup">Макіяж (+500 ₴)</span></label>
+                        <label><input type="checkbox" value="1500" class="custom-addon"> <span data-key="opt-video">Відеозйомка (+1500 ₴)</span></label>
+                        <label><input type="checkbox" value="300" class="custom-addon"> <span data-key="opt-fast">Обробка за 24 год (+300 ₴)</span></label>
+                    </div>
+                    <a href="#booking" class="btn btn-outline" data-key="price-btn">Замовити</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="booking">
+            <h2 data-key="book-main-title">Бронювання та питання</h2>
+            <div class="booking-wrapper">
+                <div class="booking-form-box">
+                    <h3 data-key="book-title" style="margin-bottom: 1.5rem; font-family: var(--font-heading);">Онлайн-замовлення зйомки</h3>
+                    <form id="booking-form">
+                        <div class="form-group">
+                            <label data-key="label-name">Ваше ім'я:</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label data-key="label-phone">Номер телефону:</label>
+                            <input type="tel" id="phone" required placeholder="+380...">
+                        </div>
+                        <div class="form-group">
+                            <label data-key="label-type">Вид зйомки:</label>
+                            <select id="type" required>
+                                <option value="portrait" data-key="opt-1">Портретна</option>
+                                <option value="family" data-key="opt-2">Сімейна</option>
+                                <option value="wedding" data-key="opt-3">Весільна</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label data-key="label-date">Дата:</label>
+                            <input type="date" id="date" required>
+                        </div>
+                        <button type="submit" class="btn" data-key="btn-send" style="width: 100%;">Відправити заявку</button>
+                    </form>
+                </div>
+
+                <div class="faq-box">
+                    <h3 data-key="faq-title" style="margin-bottom: 1.5rem; font-family: var(--font-heading);">Часті питання (FAQ)</h3>
+                    <details>
+                        <summary data-key="faq-q1">Як швидко я отримаю готові фото?</summary>
+                        <p data-key="faq-a1">Зазвичай обробка займає від 3 до 7 днів, залежно від завантаженості та обраного пакету послуг. Є можливість замовити експрес-обробку за 24 години.</p>
+                    </details>
+                    <details>
+                        <summary data-key="faq-q2">Чи допомагаєте ви з позуванням?</summary>
+                        <p data-key="faq-a2">Так, звичайно! Навіть якщо ви ніколи не були на професійній фотосесії, я підкажу, як стати, куди подивитися і що робити з руками, щоб кадри виглядали природно.</p>
+                    </details>
+                    <details>
+                        <summary data-key="faq-q3">Що робити, якщо в день зйомки буде погана погода?</summary>
+                        <p data-key="faq-a3">Ми завжди на зв'язку. Якщо погода не дозволяє провести зйомку на вулиці, ми можемо безкоштовно перенести дату або переміститися в найближчу фотостудію.</p>
+                    </details>
+                    <details>
+                        <summary data-key="faq-q4">Чи можна змінити кількість годин під час зйомки?</summary>
+                        <p data-key="faq-a4">Так, якщо після нашого часу у мене немає наступної зйомки, ви зможете продовжити фотосесію, сплативши додаткові години за стандартним тарифом.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacts">
+            <h2 data-key="contacts-main-title">Як нас знайти</h2>
+            <div class="contacts-wrapper">
+                <div class="contact-info">
+                    <h3 data-key="contacts-subtitle">Наші контакти</h3>
+                    <p><strong data-key="contact-address-lbl">Адреса:</strong> <span data-key="contact-address">вул. Садова, 90, Ірпінь</span></p>
+                    <p><strong data-key="contact-phone-lbl">Телефон:</strong> +380 (63) 186-56-91</p>
+                    <p><strong data-key="contact-email-lbl">Email:</strong> maksim.martinenko@gmail.com</p>
+                    <p><strong data-key="contact-hours-lbl">Години роботи:</strong> <span data-key="contact-hours">Пн-Нд: 10:00 - 20:00 (за записом)</span></p>
+                    
+                    <div class="features">
+                        <h4 data-key="features-title">Зручності студії:</h4>
+                        <ul>
+                            <li data-key="feat-1">✔️ Безкоштовний Wi-Fi</li>
+                            <li data-key="feat-2">✔️ Кава та чай для клієнтів</li>
+                            <li data-key="feat-3">✔️ Зручне паркування</li>
+                            <li data-key="feat-4">✔️ Гримерна кімната</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d20248.68395945802!2d30.225113674316413!3d50.51815199999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4ca0c8f9b90c1%3A0xe54d399710606f36!2sSadova%20St%2C%20Irpin'%2C%20Kyivs'ka%20oblast%2C%20Ukraine%2C%2008200!5e0!3m2!1sen!2sua!4v1709420000000!5m2!1sen!2sua" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+            <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+        </div>
+        <p>© 2026 M Portfolio. Всі права захищено.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Відгуки | Преміум</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">M Portfolio</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" data-key="nav-home">Головна</a></li>
+                <li><a href="coments.html" data-key="nav-reviews">Відгуки</a></li>
+            </ul>
+        </nav>
+        <div class="lang-switcher">
+            <button onclick="setLanguage('uk')">UA</button>
+            <button onclick="setLanguage('en')">EN</button>
+        </div>
+    </header>
+
+    <main class="reviews-page">
+        <h1 data-key="reviews-h1">Відгуки наших клієнтів</h1>
+        
+        <div id="reviews-container">
+            <div class="review-card">
+                <h3>Олена</h3>
+                <p>"Дуже задоволена зйомкою! Фото неймовірні."</p>
+                <span>⭐⭐⭐⭐⭐</span>
+            </div>
+            <div class="review-card">
+                <h3>Максим</h3>
+                <p>"Справжній професіонал своєї справи. Рекомендую!"</p>
+                <span>⭐⭐⭐⭐⭐</span>
+            </div>
+        </div>
+
+        <section class="add-review">
+            <h2 data-key="add-review-title">Залишити відгук</h2>
+            <form id="review-form">
+                <input type="text" id="rev-name" placeholder="Ваше ім'я" required>
+                
+                <div class="star-rating">
+                    <input type="radio" id="star5" name="rating" value="5" required>
+                    <label for="star5" title="5 зірок">★</label>
+                    <input type="radio" id="star4" name="rating" value="4">
+                    <label for="star4" title="4 зірки">★</label>
+                    <input type="radio" id="star3" name="rating" value="3">
+                    <label for="star3" title="3 зірки">★</label>
+                    <input type="radio" id="star2" name="rating" value="2">
+                    <label for="star2" title="2 зірки">★</label>
+                    <input type="radio" id="star1" name="rating" value="1">
+                    <label for="star1" title="1 зірка">★</label>
+                </div>
+
+                <textarea id="rev-text" placeholder="Ваш відгук" required></textarea>
+                <button type="submit" class="btn" data-key="btn-send-review">Опублікувати</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+            <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+        </div>
+        <p>© 2026 M Portfolio. Всі права захищено.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
